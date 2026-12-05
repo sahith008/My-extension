@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
   "name": "My First Extension",
-  "version": "1.0",
-  "description": "This is my first Chrome extension.",
+  "version": "1.1",
+  "description": "Summarize pages and selected text.",
+  "permissions": ["activeTab", "scripting"],
   "action": {
     "default_popup": "hello.html"
   }
